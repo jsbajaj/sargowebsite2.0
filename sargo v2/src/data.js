@@ -22,13 +22,22 @@ export const credentials = [
 
 // `headline: true` stats appear in the counter band and the 3D story; all appear on the About datasheet
 export const stats = [
-  { value: 30, suffix: '+', label: 'Years in production', headline: true },
-  { value: 200, suffix: '+', label: 'Team members', headline: true },
+  { value: 450, suffix: '+', label: 'Parts variety', headline: true },
+  { value: 250, suffix: '+', label: 'Team members', headline: true },
   { value: 80, suffix: '+', label: 'Machines', headline: true },
   { value: 25, suffix: ' Lakh+', label: 'Pieces made every month', headline: true },
   { value: 20, suffix: '+', label: 'OEM & Tier-1 customers' },
   { value: 'products', suffix: '', label: 'Product families' }, // filled in below from the product list
   { value: 3, suffix: '', label: 'Manufacturing units' },
+  { value: 30, suffix: '+', label: 'Years in production' },
+];
+// vehicle makers we are an approved Tier-2 supplier to (shown above the customer list)
+export const oems = [
+  { name: 'Mahindra', img: '/logos/oem/mahindra.svg' },
+  { name: 'Maruti Suzuki', img: '/logos/oem/suzuki.svg' },
+  { name: 'Toyota', img: '/logos/oem/toyota.svg' },
+  { name: 'Nissan', img: '/logos/oem/nissan.svg' },
+  { name: 'Tata Motors', img: '/logos/oem/tata.svg' },
 ];
 export const headlineStats = stats.filter(s => s.headline);
 

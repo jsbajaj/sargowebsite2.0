@@ -2,31 +2,13 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Search, X } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
-import { clients, exportsTo, stats } from '../data';
+import { clients, exportsTo, oems, stats } from '../data';
 import { useReveal } from '../hooks';
 
-function Logo({ c }) {
-  return c.img ? <img src={c.img} alt={c.name} loading="lazy" className={c.tall ? 'is-tall' : undefined} /> : <span className="lwall__word">{c.name}</span>;
-}
+const years = stats.find(s => s.label === 'Years in production');
 
-// two rows of logos drifting in opposite directions; the list is doubled so the loop is seamless
-function LogoWall() {
-  const half = Math.ceil(clients.length / 2);
-  const rows = [clients.slice(0, half), clients.slice(half)];
-  return (
-    <section className="lwall" aria-label="Customer logos">
-      {rows.map((row, r) => (
-        <div className={`lwall__row${r ? ' lwall__row--rev' : ''}`} key={r}>
-          <ul className="lwall__track" style={{ animationDuration: `${row.length * 4}s` }}>
-            {[...row, ...row].map((c, k) => (
-              <li key={k} aria-hidden={k >= row.length ? 'true' : undefined}><Logo c={c} /></li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </section>
-  );
-}
+// the five makers repeated to fill a wide screen, then doubled so the loop is seamless
+const oemLoop = [...oems, ...oems, ...oems];
 
 export default function ClientsPage() {
   const ref = useReveal();
@@ -38,19 +20,33 @@ export default function ClientsPage() {
     <main ref={ref} id="main" tabIndex={-1}>
       <PageHeader
         crumb="Customers"
-        title="Supplier to leading OEM & Tier-1 manufacturers."
+        title="Supplier to leading OEMs & Tier-1 manufacturers."
         lede="We supply tubular, sheet metal and machined components to automotive manufacturers of suspension, ride control and anti-vibration systems in India and abroad."
       />
 
-      <LogoWall />
+      <section className="oem" aria-labelledby="oem-title">
+        <div className="wrap">
+          <h2 id="oem-title" className="oem__title reveal">Approved Tier-2 supplier to</h2>
+        </div>
+        <div className="oem__row reveal">
+          <ul className="oem__track" style={{ animationDuration: `${oemLoop.length * 3.5}s` }}>
+            {[...oemLoop, ...oemLoop].map((o, k) => (
+              <li className="oem__item" key={k} aria-hidden={k >= oems.length ? 'true' : undefined}>
+                <img src={o.img} alt="" loading="lazy" />
+                <span>{o.name}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section className="cl-facts">
         <div className="wrap">
           <ul className="cl-facts__list reveal">
             <li><b>{clients.length}</b><span>OEM & Tier-1 customers</span></li>
-            <li><b>{stats[0].value}{stats[0].suffix}</b><span>{stats[0].label.toLowerCase()}</span></li>
+            <li><b>{years.value}{years.suffix}</b><span>{years.label.toLowerCase()}</span></li>
             <li><b>{exportsTo.length + 1}</b><span>countries we ship to, India included</span></li>
-            <li><b>Tier-2</b><span>approved supplier to Maruti Suzuki</span></li>
+            <li><b>{oems.length}</b><span>vehicle makers we're an approved Tier-2 supplier to</span></li>
           </ul>
         </div>
       </section>

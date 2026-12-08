@@ -48,7 +48,7 @@ export default function Infrastructure() {
       <PageHeader
         crumb="Infrastructure"
         title="Machines that make the parts."
-        lede={`80+ machines — CNC turning, automatic lathes, cutting, forming and inspection — run by a team of 200+ across our ${plants.length} manufacturing units in Faridabad and Palwal, Haryana.`}
+        lede={`80+ machines — CNC turning, automatic lathes, cutting, forming and inspection — run by a team of 250+ across our ${plants.length} manufacturing units in Faridabad and Palwal, Haryana.`}
       />
 
       <section className="infra">

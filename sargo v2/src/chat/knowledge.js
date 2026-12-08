@@ -11,7 +11,7 @@ export const topics = [
   {
     id: 'about',
     keys: ['about', 'who', 'company', 'sargo', 'history', 'background', 'founded', 'experience', 'years', 'old', 'overview', 'tell me'],
-    answer: () => `Sargo Tools Pvt. Ltd. has manufactured precision automotive components for 30+ years. We make tubular components, sheet metal parts and turned & machined parts for OEM and Tier-1 suppliers, from three plants in Faridabad and Palwal, Haryana, India. Our team of 200+ people runs 80+ machines and makes more than 25 lakh (2.5 million) pieces every month. We're an approved Tier-2 supplier to Maruti Suzuki and certified to IATF 16949.`,
+    answer: () => `Sargo Tools Pvt. Ltd. has manufactured precision automotive components for 30+ years. We make tubular components, sheet metal parts and turned & machined parts for OEM and Tier-1 suppliers, from three plants in Faridabad and Palwal, Haryana, India. Our team of 250+ people runs 80+ machines and makes more than 25 lakh (2.5 million) pieces every month. We're an approved Tier-2 supplier to Maruti Suzuki and certified to IATF 16949.`,
     links: [{ label: 'About us', to: '/about' }],
   },
   {
@@ -43,7 +43,7 @@ export const topics = [
   {
     id: 'capacity',
     keys: ['capacity', 'volume', 'volumes', 'output', 'production', 'how many', 'pieces', 'per month', 'monthly', 'team', 'employees', 'staff', 'people', 'workers', 'size', 'big'],
-    answer: () => `We make more than 25 lakh (2.5 million) pieces every month, with a team of 200+ people running 80+ machines across three manufacturing units in Faridabad and Palwal.`,
+    answer: () => `We make more than 25 lakh (2.5 million) pieces every month, with a team of 250+ people running 80+ machines across three manufacturing units in Faridabad and Palwal.`,
     links: [{ label: 'See infrastructure', to: '/infrastructure' }],
   },
   {
