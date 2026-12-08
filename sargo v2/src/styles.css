@@ -862,7 +862,10 @@ main:focus { outline: none; }
 .mfilter .seg { background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .machine__media:hover img { transform: scale(1.04); }
 .machine__no { position: absolute; left: 0; top: 0; padding: 10px 14px; background: var(--gold); color: #140d02; font-weight: 900; font-stretch: 85%; font-size: 22px; line-height: 1; }
-.machine__name { margin: 0 0 14px; font-weight: 900; font-stretch: 90%; font-size: clamp(30px, 3.4vw, 48px); line-height: 1; letter-spacing: -.02em; }
+.machine__body .tagline { font-size: clamp(22px, 2.4vw, 32px); letter-spacing: .08em; line-height: 1.2; margin-bottom: 12px; }
+.machine__body .tagline { align-items: flex-start; }
+.machine__body .tagline::before { flex: none; margin-top: .6em; }
+.machine__name { margin: 0 0 14px; font-weight: 900; font-stretch: 90%; font-size: clamp(17px, 1.4vw, 20px); line-height: 1; letter-spacing: -.02em; }
 .machine__desc { margin: 0 0 22px; color: var(--ink-2); font-size: 17px; max-width: 48ch; }
 .machine__tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .machine__tags li { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); font-weight: 600; font-size: 14px; }

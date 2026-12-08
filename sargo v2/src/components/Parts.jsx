@@ -98,7 +98,7 @@ export default function Parts() {
         <div className="section-head reveal">
           <div>
             <p className="tagline">Our products</p>
-            <h2 className="h2">{products.length} product families, one standard.</h2>
+            <h2 className="h2">{products.length} Product families, One standard.</h2>
           </div>
           <div className="seg" role="group" aria-label="Filter parts by process">
             {categories.map(c => (

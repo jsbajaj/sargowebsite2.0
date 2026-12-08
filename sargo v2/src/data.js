@@ -236,33 +236,33 @@ export const machineGroups = [
 // cover: photo fills the frame (shop-floor shots); otherwise the machine sits on white
 export const machines = [
   {
-    name: 'Jaewoo Twin G 165', type: 'Dual-spindle CNC turning centre', group: 'turning',
+    name: 'Twin-spindle CNC lathe', type: 'Dual-spindle CNC turning centre', group: 'turning',
     img: '/machines/jaewoo-twin-g-165.webp',
     desc: 'Gantry-loaded twin-spindle CNC lathe that machines both sides of a part in a single setup — for consistent turned diameters, bores and faces at volume.',
     tags: ['CNC turning', 'Dual spindle', 'Gantry loading'],
   },
   {
-    name: 'LMW S Turn 1', type: 'CNC turning centre', group: 'turning',
+    name: 'CNC lathe', type: 'CNC turning centre', group: 'turning',
     img: '/machines/lmw-s-turn-1.webp',
-    desc: 'Compact CNC lathe from Lakshmi Machine Works for precise bores, grooves, tapers and threads on turned and machined parts.',
-    tags: ['CNC turning', 'Fanuc control', 'Tight tolerances'],
+    desc: 'Compact CNC lathe for precise bores, grooves, tapers and threads on turned and machined parts.',
+    tags: ['CNC turning', 'CNC control', 'Tight tolerances'],
   },
   {
-    name: 'Sikka Automat A-42', type: 'Cam-operated automatic lathe', group: 'turning',
+    name: 'Cam automatic lathe', type: 'Cam-operated automatic lathe', group: 'turning',
     img: '/machines/sikka-automat-a42.webp',
     desc: 'Cam-driven bar automatic that turns, forms and parts off small components continuously, with very short cycle times.',
     tags: ['Bar fed', 'Cam operated', 'High volume'],
   },
   {
-    name: 'Yash automatic lathe', type: 'Traub-type bar automatic', group: 'turning',
+    name: 'Automatic lathe', type: 'Multi-slide bar automatic', group: 'turning',
     img: '/machines/yash-automatic-lathe.webp',
-    desc: 'Traub-type automatic with multiple cross slides, built for repeatable small turned parts straight from bar stock.',
+    desc: 'Multi-slide automatic with multiple cross slides, built for repeatable small turned parts straight from bar stock.',
     tags: ['Automatic turning', 'Bar fed', 'Repeatable'],
   },
   {
-    name: 'Traub-type automatics', type: 'Bar-fed automatic lathes', group: 'turning',
+    name: 'Automatic lathe line', type: 'Bar-fed automatic lathes', group: 'turning',
     img: '/machines/traub-type-automatic.webp',
-    desc: 'A bank of Traub-type automatics with coolant-fed tooling, running high-volume turned components around the clock.',
+    desc: 'A bank of bar-fed automatics with coolant-fed tooling, running high-volume turned components around the clock.',
     tags: ['Automatic turning', 'Coolant fed', 'Multi-machine'],
   },
   {
@@ -270,12 +270,6 @@ export const machines = [
     img: '/machines/mh430-lathe.webp',
     desc: 'All-geared centre lathe with a 1,000 mm bed for longer and larger-diameter work, tooling trials and first-off samples.',
     tags: ['All geared', '1,000 mm bed', 'Samples & trials'],
-  },
-  {
-    name: 'Satnam lathe', type: 'Centre lathe', group: 'turning',
-    img: '/machines/satnam-lathe.webp', cover: true,
-    desc: 'Heavy centre lathe set up with a dial indicator to hold run-out and concentricity on larger turned work.',
-    tags: ['Dial-indicator setting', 'Run-out control', 'Heavy work'],
   },
   {
     name: 'Centre lathes', type: 'Conventional turning', group: 'turning',
@@ -290,27 +284,33 @@ export const machines = [
     tags: ['Fiber laser', 'Auto bar loading', 'Profiles & holes'],
   },
   {
-    name: 'SOCO FA-111DR', type: 'Automatic circular cold saw', group: 'cutting',
+    name: 'Automatic cold saw', type: 'Automatic circular cold saw', group: 'cutting',
     img: '/machines/soco-fa111dr-saw.webp',
     desc: 'Fully automatic cold saw with hydraulic feed and clamping for clean, square, burr-minimal cuts on tube and bar.',
     tags: ['Automatic feed', 'Cold sawing', 'Square cuts'],
   },
   {
-    name: 'SOCO cold saw', type: 'Semi-automatic circular saw', group: 'cutting',
+    name: 'Circular cold saw', type: 'Semi-automatic circular saw', group: 'cutting',
     img: '/machines/soco-cold-saw.webp',
     desc: 'Semi-automatic cold saw for smaller batches, odd lengths and quick changeovers.',
     tags: ['Semi-automatic', 'Quick changeover', 'Short runs'],
   },
   {
-    name: 'JET dual-head chamfering machine', type: 'Automatic pipe & bar chamfering', group: 'forming',
+    name: 'Centreless grinder', type: 'Centreless grinding', group: 'forming',
+    img: '/machines/satnam-lathe.webp', cover: true,
+    desc: 'Grinds the outside diameter of shafts, pins and sleeves without centres, for a fine finish, close size control and true roundness. A dial indicator checks every setting.',
+    tags: ['OD grinding', 'Fine finish', 'Roundness control'],
+  },
+  {
+    name: 'Dual-head chamfering machine', type: 'Automatic pipe & bar chamfering', group: 'forming',
     img: '/machines/jet-dual-head-chamfering.webp',
     desc: 'Automatic dual-head machine that faces and chamfers both ends of cut tube and bar in one pass, giving clean, burr-free ends ready for forming and machining.',
     tags: ['Tube end finishing', 'Dual head', 'Automatic feed'],
   },
   {
-    name: 'Tube end chamfering machine', type: 'Hydraulic end finishing', group: 'forming',
+    name: 'Single-head chamfering machine', type: 'Single-head chamfering', group: 'forming',
     img: '/machines/tube-end-chamfering.webp',
-    desc: 'Hydraulically clamped machine that chamfers and faces tube ends, operated by foot pedal for fast loading.',
+    desc: 'Single-head machine that chamfers and faces one tube end at a time, with hydraulic clamping and a foot pedal for fast loading.',
     tags: ['Hydraulic clamping', 'Chamfer & face', 'Foot-pedal operated'],
   },
   {
@@ -320,13 +320,13 @@ export const machines = [
     tags: ['Expanding & reducing', 'Multi-station', 'Hydraulic'],
   },
   {
-    name: 'Primapress power press', type: 'C-frame mechanical press', group: 'forming',
+    name: 'Power press', type: 'C-frame mechanical press', group: 'forming',
     img: '/machines/primapress-power-press.webp',
     desc: 'Mechanical power press for blanking, piercing and forming sheet metal parts and sub-assemblies.',
     tags: ['Blanking & piercing', 'Sheet metal', 'Press tools'],
   },
   {
-    name: 'Welson spot welder', type: 'Resistance spot welding', group: 'forming',
+    name: 'Spot welder', type: 'Resistance spot welding', group: 'forming',
     img: '/machines/welson-spot-welder.webp',
     desc: 'Pedal-operated spot welder with an electronic timer for strong, consistent welds on sheet metal assemblies.',
     tags: ['Spot welding', 'Electronic timer', 'Sub-assemblies'],
@@ -350,13 +350,13 @@ export const machines = [
     tags: ['Traceability', 'Batch codes', 'Permanent marking'],
   },
   {
-    name: 'Screw air compressor', type: 'With dryer and air receivers', group: 'utilities',
+    name: 'Screw air compressor', type: 'Air compressor', group: 'utilities',
     img: '/machines/air-compressor.webp', cover: true,
     desc: 'Screw compressor with a refrigerated dryer and receiver tanks, supplying clean, dry air to pneumatic fixtures and machines.',
     tags: ['Dry compressed air', 'Receiver tanks', 'Plant-wide supply'],
   },
   {
-    name: 'Tata Motors genset', type: 'Diesel generator, power backup', group: 'utilities',
+    name: 'Diesel genset', type: 'Diesel generator, power backup', group: 'utilities',
     img: '/machines/tata-genset.webp',
     desc: 'CPCB IV+ diesel generator that keeps production running through power cuts, so deliveries stay on schedule.',
     tags: ['Power backup', 'CPCB IV+', 'No downtime'],

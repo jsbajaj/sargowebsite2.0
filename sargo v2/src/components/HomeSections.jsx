@@ -8,7 +8,7 @@ import { useCount, useInView, useReveal } from '../hooks';
 /* ---------- Service boxes that overlap the bottom of the hero ---------- */
 const services = [
   { Icon: Layers, title: 'Tubular components', body: 'Loops, sleeves, rings and tubes — cut, rolled and swaged.', count: products.filter(p => p.cat === 'tubular').length },
-  { Icon: Cog, title: 'Turned & machined', body: 'Shafts, bushes, retainers and cylinder tubes on CNC centres.', count: products.filter(p => p.cat === 'turned').length },
+  { Icon: Cog, title: 'Turned & Machined components', body: 'Shafts, bushes, retainers and cylinder tubes on CNC centres.', count: products.filter(p => p.cat === 'turned').length },
   { Icon: Ruler, title: 'Sheet metal parts', body: 'Stamped, formed and welded parts and sub-assemblies.', count: products.filter(p => p.cat === 'sheet').length },
   { Icon: PenTool, title: 'Build to drawing', body: 'Send your drawing — our engineers review it before tooling.', count: null },
 ];

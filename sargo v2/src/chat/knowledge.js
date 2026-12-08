@@ -36,7 +36,7 @@ export const topics = [
   },
   {
     id: 'infrastructure',
-    keys: ['infrastructure', 'machine', 'machines', 'machinery', 'equipment', 'facility', 'facilities', 'shop floor', 'lathe', 'lathes', 'jaewoo', 'traub', 'projector', 'laser marking', 'spot welder', 'power press', 'chamfering', 'saw', 'compressor', 'generator', 'genset', 'what machines'],
+    keys: ['infrastructure', 'machine', 'machines', 'machinery', 'equipment', 'facility', 'facilities', 'shop floor', 'lathe', 'lathes', 'jaewoo', 'traub', 'projector', 'laser marking', 'spot welder', 'power press', 'chamfering', 'grinder', 'grinding', 'centreless', 'centerless', 'saw', 'compressor', 'generator', 'genset', 'what machines'],
     answer: () => `Our machinery includes:\n${machines.map(m => `• ${m.name} — ${m.type.toLowerCase()}`).join('\n')}\n\nCapabilities: ${list(capabilities.map(c => c.title.toLowerCase()))}.`,
     links: [{ label: 'See infrastructure', to: '/infrastructure' }],
   },
