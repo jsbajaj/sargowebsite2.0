@@ -6,6 +6,8 @@ import { useDialog } from '../hooks';
 
 // "View our system": opens the manufacturing & delivery explainer in a lightbox.
 // The file has no audio track (stripped at encode) and the player is muted as well.
+const SPEED = 0.75; // played slightly slower so each step is easier to follow
+
 export default function SystemVideo({ className = 'btn btn--line btn--lg', label = 'View our system' }) {
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
@@ -27,6 +29,8 @@ export default function SystemVideo({ className = 'btn btn--line btn--lg', label
                 <button className="vbox__close" onClick={close} aria-label="Close video" autoFocus><X size={20} /></button>
                 <video src="/shopfloor/our-system.mp4" poster="/shopfloor/our-system.webp"
                   autoPlay muted playsInline controls controlsList="nodownload noplaybackrate" disablePictureInPicture
+                  onLoadedMetadata={e => { e.currentTarget.defaultPlaybackRate = SPEED; e.currentTarget.playbackRate = SPEED; }}
+                  onRateChange={e => { if (e.currentTarget.playbackRate !== SPEED) e.currentTarget.playbackRate = SPEED; }}
                   onVolumeChange={e => { e.currentTarget.muted = true; }} />
                 <figcaption>Our system — from the first meeting to delivery at your plant.</figcaption>
               </motion.figure>
