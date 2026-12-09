@@ -80,6 +80,7 @@ export const process = [
 ];
 
 export const certifications = [
+  { std: 'ZED Gold', scope: 'MSME Sustainable (ZED) certification — Zero Defect Zero Effect, Government of India', site: 'IMT Faridabad', issuer: 'Ministry of MSME', no: '30082025_513901', valid: 'Aug 2028', featured: true, img: '/certs/zed-gold.webp', issued: 'Aug 2025' },
   { std: 'IATF 16949:2016', scope: 'Automotive quality management — sheet metal & tubular components', site: 'Unit 3, IMT Faridabad', issuer: 'BSI', no: 'FS 9 1EV', valid: 'Jan 2027' },
   { std: 'ISO 14001:2015', scope: 'Environmental management — tubular & sheet metal components', site: 'Unit 2, Palwal', issuer: 'Magnitude Management Services', no: '24ME6SU58', valid: 'Jun 2027' },
   { std: 'ISO 45001:2018', scope: 'Occupational health & safety management', site: 'Unit 2, Palwal', issuer: 'Magnitude Management Services', no: '24ME6OSH19', valid: 'Jun 2027' },

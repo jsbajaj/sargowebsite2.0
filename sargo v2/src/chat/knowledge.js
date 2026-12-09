@@ -48,7 +48,7 @@ export const topics = [
   },
   {
     id: 'quality',
-    keys: ['quality', 'certified', 'certification', 'certifications', 'iso', 'iatf', '16949', '9001', '14001', '45001', 'standard', 'audit', 'approved', 'approval', 'mace', 'maruti', 'zero defect'],
+    keys: ['quality', 'certified', 'certification', 'certifications', 'iso', 'iatf', '16949', '9001', '14001', '45001', 'standard', 'audit', 'approved', 'approval', 'mace', 'maruti', 'zero defect', 'zed', 'msme', 'zed gold'],
     answer: () => {
       const c = certifications.filter(x => x.no !== '—').map(x => `• ${x.std} — ${x.scope} (${x.site}, issued by ${x.issuer}, valid until ${x.valid})`).join('\n');
       return `Our certifications:\n${c}\n• ISO 9001:2015 — quality management\n\nWe're also an approved Tier-2 supplier to Maruti Suzuki and have completed Maruti's MACE programme.`;

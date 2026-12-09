@@ -541,6 +541,20 @@ main:focus { outline: none; }
 .pcard__cat { font-size: 13px; font-weight: 600; color: var(--gold-ink); margin: 0; }
 
 /* Certifications register */
+/* ZED Gold feature card */
+.zed { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: clamp(28px, 4vw, 56px); align-items: center; margin: 0 0 28px; padding: clamp(22px, 3vw, 36px); border-radius: var(--r); background: linear-gradient(135deg, #fffaf0 0%, #fff 55%); border: 1px solid #ecd9b0; box-shadow: 0 30px 60px -40px rgba(147,96,12,.45); }
+.zed__doc { position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 18px 40px -24px rgba(8,13,18,.4); transition: transform .4s var(--ease); }
+.zed__doc:hover, .zed__doc:focus-visible { transform: scale(1.02); }
+.zed__doc img { display: block; width: 100%; height: auto; }
+.zed__view { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 600; }
+.zed__badge { margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); }
+.zed__title { margin: 0 0 16px; font-weight: 900; font-stretch: 90%; font-size: clamp(34px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; }
+.zed__title span { background: linear-gradient(120deg, #b07a1c, #e8b04a 45%, #a86f12); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.zed__text { margin: 0 0 24px; color: var(--ink-2); font-size: 17px; max-width: 56ch; }
+.zed__facts { margin: 0; display: grid; grid-template-columns: repeat(4, auto); gap: 18px 28px; justify-content: start; }
+.zed__facts dt { font-size: 12.5px; font-weight: 600; color: var(--muted); margin: 0 0 4px; }
+.zed__facts dd { margin: 0; font-weight: 700; }
+@media (max-width: 900px) { .zed { grid-template-columns: 1fr; } .zed__doc { max-width: 340px; } .zed__facts { grid-template-columns: repeat(2, auto); } }
 .register { border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
 .register table { width: 100%; border-collapse: collapse; font-size: 15px; }
 .register thead th { text-align: left; font-size: 12.5px; font-weight: 600; color: var(--muted); padding: 14px 20px; background: #f8fafb; border-bottom: 1px solid var(--line); white-space: nowrap; }
